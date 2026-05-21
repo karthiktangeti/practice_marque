@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Contact Form</h1>
+    <form action="submit_form.php" method="post">
+      <label for="name">Name:</label><br />
+      <input
+        type="text"
+        id="name"
+        name="name"
+        required
+        placeholder="karthik please enter the name"
+        autocomplete="name"
+      /><br /><br />
+
+      <label for="email">Email:</label><br />
+      <input
+        type="email"
+        id="email"
+        name="email"
+        required    
+        placeholder="karthik please enter the email"
+        autocomplete="    email"
+      /><br /><br />
+      <label for="phone">Phone:</label><br />
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        required
+        placeholder="karthik please enter the phone number"
+        autocomplete="tel" ><br /><br />
+        <br />
+        <label for="date">Date:</label><br />
+      <input
+        type="date"
+        id="date"
+        name="date"
+        required
+        placeholder="karthik please enter the date"><br /><br />
+      <label for="time">Time:</label><br />
+      <input
+        type="time"
+        id="time"
+        name="time"
+        required
+        placeholder="karthik please enter the time"><br /><br />
+        <label for="url">URL:</label><br />
+      <input
+        type="url"
+        id="url"
+        name="url"
+        required
+        placeholder="karthik please enter the URL"
+        autocomplete="url"
+      /><br /><br />
+      <label for="age">Age:</label><br />
+      <input
+        type="number"
+        id="age"
+        name="age"
+        min="0"
+        max="120"
+        placeholder="karthik please enter the age"
+      /><br /><br />
+
+      <label for="message">Message:</label><br />
+      <textarea
+        id="message"
+        name="message"
+        rows="5"
+        required
+        placeholder="karthik please enter the    message"
+      ></textarea
+      ><br /><br />
+      <volume>Volume</volume><br />
+      <input
+        type="range"
+        id="volume"
+        name="volume"
+        min="0"
+        max="100"
+      /><br /><br />
+
+      <input type="submit" value="Submit" />
+    </form>
+    <video controls autoplay loop muted>
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+      Your browser does not support the video tag.</video>
+      <audio controls autoplay loop muted>
+        <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg" />
+        Your browser does not support the audio tag.</audio>  
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/vuAml5Xtba8?si=try25KPZnNM8634s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </body>
+</html>

@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sports Physical Form</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        margin: 20px;
+      }
+      input[type="text"] {
+        border: none;
+        outline: none;
+        border-bottom: 1px solid #000;
+        margin: 2px;
+        padding: 2px;
+      }
+      /* Visual cue for required fields */
+      input[type="text"]:required {
+        border-bottom: 2px solid #b22222;
+      }
+      fieldset {
+        border: none;
+        outline: none;
+        margin-bottom: 20px;
+      }
+      ul {
+        list-style-type: none;
+        padding-left: 0;
+      }
+      li {
+        margin-bottom: 10px;
+      }
+      table,
+      th,
+      td {
+        border: 2px solid rgba(55, 128, 3, 0.807);
+        border-collapse: collapse;
+        padding: 6px;
+        text-align: left;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Sports Physical Form</h1>
+
+    <form action="success.html" method="get">
+      <!-- Section 1: Athlete Information -->
+      <fieldset>
+        <legend><h3>Athlete Information</h3></legend>
+        <ul>
+          <li>
+            <label for="name">Name: </label>
+            <input type="text" id="name" required />
+          </li>
+          <li>
+            <label for="school">School/Team: </label>
+            <input type="text" id="school" required />
+          </li>
+          <li>
+            <label for="sport">Sport: </label>
+            <input type="text" id="sport" required />
+          </li>
+          <li>
+            <label for="parent">Parent/Guardian: </label>
+            <input type="text" id="parent" required />
+          </li>
+          <li>
+            <label for="contact">Contact Number: </label>
+            <input type="text" id="contact" required />
+          </li>
+        </ul>
+      </fieldset>
+
+      <!-- Section 2: Medical History -->
+      <fieldset>
+        <legend><h3>Medical History for Athletes</h3></legend>
+        <ul>
+          <li>
+            <span>History of concussions? </span>
+            <input
+              type="radio"
+              id="concussion-yes"
+              name="concussion"
+              value="yes"
+              required
+            />
+            <label for="concussion-yes">Yes</label>
+
+            <input
+              type="radio"
+              id="concussion-no"
+              name="concussion"
+              value="no"
+            />
+            <label for="concussion-no">No</label>
+          </li>
+
+          <li>
+            <label for="previous-injuries">Previous Injuries/Surgeries: </label>
+            <input
+              type="text"
+              id="previous-injuries"
+              placeholder="Type None if applicable"
+              required
+            />
+          </li>
+
+          <li>
+            <span>Taking any regular medications? </span>
+            <input
+              type="radio"
+              id="meds-yes"
+              name="medications"
+              value="yes"
+              required
+            />
+            <label for="meds-yes">Yes</label>
+
+            <input type="radio" id="meds-no" name="medications" value="no" />
+            <label for="meds-no">No</label>
+          </li>
+
+          <li>
+            <span>History of asthma or breathing issues? </span>
+            <input
+              type="radio"
+              id="asthma-yes"
+              name="asthma"
+              value="yes"
+              required
+            />
+            <label for="asthma-yes">Yes</label>
+
+            <input type="radio" id="asthma-no" name="asthma" value="no" />
+            <label for="asthma-no">No</label>
+          </li>
+        </ul>
+      </fieldset>
+
+      <!-- Section 3: Fitness Assessments -->
+      <fieldset>
+        <legend><h3>Fitness Assessments</h3></legend>
+        <table>
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Pass</th>
+              <th>Fail</th>
+              <th>Comments</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cardiovascular</td>
+              <td>
+                <input
+                  type="radio"
+                  id="cardio-pass"
+                  name="cardio_status"
+                  value="pass"
+                  required
+                />
+              </td>
+              <td>
+                <input
+                  type="radio"
+                  id="cardio-fail"
+                  name="cardio_status"
+                  value="fail"
+                />
+              </td>
+              <td><input type="text" id="cardio-comments" /></td>
+            </tr>
+
+            <tr>
+              <td>Musculoskeletal</td>
+              <td>
+                <input
+                  type="radio"
+                  id="musculo-pass"
+                  name="musculo_status"
+                  value="pass"
+                  required
+                />
+              </td>
+              <td>
+                <input
+                  type="radio"
+                  id="musculo-fail"
+                  name="musculo_status"
+                  value="fail"
+                />
+              </td>
+              <td><input type="text" id="musculo-comments" /></td>
+            </tr>
+
+            <tr>
+              <td>Neurological</td>
+              <td>
+                <input
+                  type="radio"
+                  id="neuro-pass"
+                  name="neuro_status"
+                  value="pass"
+                  required
+                />
+              </td>
+              <td>
+                <input
+                  type="radio"
+                  id="neuro-fail"
+                  name="neuro_status"
+                  value="fail"
+                />
+              </td>
+              <td><input type="text" id="neuro-comments" /></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Doctor's Recommendations for Sports Participation</h3>
+      </fieldset>
+
+      <button type="submit">Submit Form</button>
+    </form>
+  </body>
+</html>
